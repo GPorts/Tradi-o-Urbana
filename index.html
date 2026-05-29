@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradição Urbana | Bar & Restaurante Contemporâneo</title>
+    
+    <!-- Meta Tags SEO -->
+    <meta name="description" content="Com mais de 17 anos de história em Sorocaba, o Tradição Urbana oferece uma experiência gastronômica premium sob o comando do renomado Chef Zezinho. Reserve sua mesa!">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.tradicaourbana.com.br/home">
+    
+    <!-- Open Graph (Facebook / Instagram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tradicaourbana.com.br/">
+    <meta property="og:title" content="Tradição Urbana | Bar & Restaurante Contemporâneo">
+    <meta property="og:description" content="Gastronomia contemporânea, ambiente rústico requintado e momentos memoráveis. Conheça as criações do Chef Zezinho.">
+    <meta property="og:image" content="Tradição Urbana_files/01JNP14DFGDNC502795S2VRB8C.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tradição Urbana | Bar & Restaurante Contemporâneo">
+    <meta name="twitter:description" content="Com mais de 17 anos de história em Sorocaba, oferecemos pratos artesanais refinados em um ambiente acolhedor.">
+    <meta name="twitter:image" content="Tradição Urbana_files/01JNP14DFGDNC502795S2VRB8C.png">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="https://www.tradicaourbana.com.br/favicon.ico" type="image/x-icon">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tu: {
+                            dark: '#0B0B0C',       /* Deep black background */
+                            card: '#161618',       /* Dark grey cards */
+                            bronze: '#C5A880',     /* Premium bronze accent */
+                            gold: '#D4AF37',       /* High-end gold highlight */
+                            light: '#F4F4F6',      /* Elegant off-white text */
+                            muted: '#9A9A9F',      /* Cool grey subtexts */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts: Cormorant Garamond (Serif Luxuosa) & Plus Jakarta Sans (Sans-serif Elegante) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Premium Custom Styles & Animations -->
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0B0B0C;
+            color: #F4F4F6;
+            overflow-x: hidden;
+        }
+        
+        .serif-title {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Smooth Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0B0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A880;
+            border-radius: 10px;
+            border: 2px solid #0B0B0C;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+
+        /* Glassmorphism Classes */
+        .glass-header {
+            background: rgba(11, 11, 12, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .glass-card {
+            background: rgba(22, 22, 24, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+        }
+
+        /* Text Gold Gradient */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F4F4F6 0%, #C5A880 50%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-glow {
+            box-shadow: 0 0 15px rgba(197, 168, 128, 0.15);
+        }
+        
+        .gold-glow:hover {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Custom Hover Zoom */
+        .hover-zoom img {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .hover-zoom:hover img {
+            transform: scale(1.06);
+        }
+
+        /* Active Navigation Line Hover Effect */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: #C5A880;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Keyframe animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="selection:bg-tu-bronze selection:text-tu-dark">
+
+    <!-- HEADER / NAVEGAÇÃO -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-500 glass-header" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 h-20 md:h-24 flex items-center justify-between">
+            <!-- Logo Real do Restaurante -->
+            <a href="#inicio" class="flex items-center group">
+                <img src="Tradição Urbana_files/logo-tradicao-urbana.webp" alt="Tradição Urbana Logo" class="h-10 md:h-12 w-auto object-contain group-hover:opacity-90 transition duration-300">
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden lg:flex items-center space-x-10 text-xs font-semibold uppercase tracking-widest text-tu-light">
+                <a href="#inicio" class="nav-link hover:text-tu-bronze transition-colors duration-300">Início</a>
+                <a href="#sobre" class="nav-link hover:text-tu-bronze transition-colors duration-300">Sobre Nós</a>
+                <a href="#cardapio" class="nav-link hover:text-tu-bronze transition-colors duration-300">O Cardápio</a>
+                <a href="#diferenciais" class="nav-link hover:text-tu-bronze transition-colors duration-300">Diferenciais</a>
+                <a href="#reservas" class="nav-link hover:text-tu-bronze transition-colors duration-300">Contato</a>
+            </nav>
+
+            <!-- CTA Header -->
+            <div class="hidden lg:block">
+                <a href="#reservas" class="inline-flex items-center justify-center text-xs font-bold uppercase tracking-widest px-6 py-3 border border-tu-bronze text-tu-bronze hover:bg-tu-bronze hover:text-tu-dark transition-all duration-300 gold-glow rounded-sm">
+                    Reservar Mesa
+                </a>
+            </div>
+
+            <!-- Hamburger Button (Mobile) -->
+            <button class="lg:hidden text-tu-light focus:outline-none flex flex-col justify-center items-center w-8 h-8" id="menu-btn" aria-label="Abrir Menu">
+                <span class="w-6 h-0.5 bg-current transition-all duration-300 mb-1.5" id="line1"></span>
+                <span class="w-6 h-0.5 bg-current transition-all duration-300 mb-1.5" id="line2"></span>
+                <span class="w-6 h-0.5 bg-current transition-all duration-300" id="line3"></span>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Overlay -->
+        <div class="fixed inset-0 w-screen h-screen bg-tu-dark/95 backdrop-blur-xl z-40 flex flex-col justify-center items-center transition-all duration-500 translate-x-full lg:hidden" id="mobile-menu">
+            <nav class="flex flex-col space-y-8 text-center text-lg serif-title tracking-widest uppercase text-tu-light">
+                <a href="#inicio" class="mobile-nav-link text-2xl hover:text-tu-bronze transition duration-300">Início</a>
+                <a href="#sobre" class="mobile-nav-link text-2xl hover:text-tu-bronze transition duration-300">Sobre Nós</a>
+                <a href="#cardapio" class="mobile-nav-link text-2xl hover:text-tu-bronze transition duration-300">O Cardápio</a>
+                <a href="#diferenciais" class="mobile-nav-link text-2xl hover:text-tu-bronze transition duration-300">Diferenciais</a>
+                <a href="#reservas" class="mobile-nav-link text-2xl hover:text-tu-bronze transition duration-300">Contato</a>
+            </nav>
+            <div class="mt-12">
+                <a href="#reservas" class="mobile-nav-link inline-block text-sm font-bold uppercase tracking-widest px-8 py-4 bg-tu-bronze text-tu-dark hover:bg-tu-gold hover:text-tu-dark transition-all duration-300 rounded-sm">
+                    Fazer Reserva Online
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- HERO SECTION (IMERSIVA & PREMIUM COM IMAGEM DE FUNDO REAL) -->
+        <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-24 pb-12 overflow-hidden bg-cover bg-center" style="background-image: url('Tradição Urbana_files/01JNP14DFGDNC502795S2VRB8C.png');">
+            <!-- Escurecimento da imagem de fundo com degradê elegante -->
+            <div class="absolute inset-0 bg-gradient-to-t from-tu-dark via-tu-dark/65 to-tu-dark/85 z-10"></div>
+            
+            <div class="relative z-30 max-w-5xl mx-auto px-6 text-center animate-fade-in mt-12 md:mt-0">
+                <!-- Golden Badge -->
+                <span class="inline-flex items-center space-x-2 text-[11px] font-bold uppercase tracking-[0.4em] text-tu-bronze bg-tu-bronze/10 border border-tu-bronze/30 px-4 py-2 rounded-full mb-6">
+                    <span>✧</span><span>Mais de 17 anos de Tradição</span><span>✧</span>
+                </span>
+
+                <!-- Título Imponente Serif -->
+                <h1 class="serif-title text-4xl sm:text-6xl md:text-8xl font-medium tracking-wide leading-tight mb-8 text-tu-light">
+                    Sabores Únicos,<br>
+                    <span class="gold-gradient-text italic font-normal">Experiências Memoráveis</span>
+                </h1>
+
+                <!-- Subtítulo refinado -->
+                <p class="max-w-2xl mx-auto text-sm sm:text-lg text-tu-muted font-light leading-relaxed mb-10">
+                    O Tradição Urbana une a sofisticação da alta gastronomia contemporânea a um ambiente acolhedor e icônico em Sorocaba, sob a cuidadosa regência do renomado <strong>Chef Zezinho</strong>.
+                </p>
+
+                <!-- Dual CTAs de conversão -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#cardapio" class="w-full sm:w-auto text-xs font-bold uppercase tracking-widest px-8 py-4 bg-tu-bronze text-tu-dark hover:bg-tu-gold hover:text-tu-dark transition-all duration-300 gold-glow rounded-sm text-center">
+                        Explorar Cardápio
+                    </a>
+                    <a href="#reservas" class="w-full sm:w-auto text-xs font-bold uppercase tracking-widest px-8 py-4 border border-tu-light/40 text-tu-light hover:border-tu-bronze hover:text-tu-bronze transition-all duration-300 rounded-sm text-center">
+                        Reservar uma Mesa
+                    </a>
+                </div>
+            </div>
+
+            <!-- Botão indicator de Scroll para descer -->
+            <div class="absolute bottom-8 left-2/4 -translate-x-2/4 z-30 hidden md:block">
+                <a href="#sobre" class="flex flex-col items-center group" aria-label="Rolar para baixo">
+                    <span class="text-[9px] tracking-[0.3em] uppercase text-tu-muted group-hover:text-tu-bronze transition-colors duration-300 mb-2">Desvendar</span>
+                    <svg class="w-5 h-5 text-tu-bronze animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- SOBRE NÓS (ALMA E CHEF ZEZINHO - FOTO REAL) -->
+        <section id="sobre" class="relative py-20 md:py-32 bg-tu-dark border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Coluna de Imagem com Foto Real de Chef Zezinho -->
+                <div class="lg:col-span-5 relative order-2 lg:order-1">
+                    <div class="absolute -top-4 -left-4 w-full h-full border border-tu-bronze/35 rounded-sm z-0"></div>
+                    <div class="relative z-10 overflow-hidden rounded-sm hover-zoom">
+                        <img src="Tradição Urbana_files/aboutus.webp" alt="Chef Zezinho no Tradição Urbana" class="w-full object-cover aspect-[4/5] shadow-2xl">
+                    </div>
+                    <!-- Selo flutuante de Experiência -->
+                    <div class="absolute -bottom-6 -right-6 bg-tu-bronze text-tu-dark p-6 rounded-none z-20 shadow-2xl text-center hidden md:block border border-tu-gold">
+                        <span class="serif-title text-4xl font-extrabold block">25+</span>
+                        <span class="text-[9px] tracking-[0.2em] font-bold uppercase block mt-1">Anos de Experiência</span>
+                    </div>
+                </div>
+
+                <!-- Coluna de Texto (Lado Direito) -->
+                <div class="lg:col-span-7 space-y-8 order-1 lg:order-2">
+                    <div class="space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-[0.3em] text-tu-bronze block">Tradição & Excelência</span>
+                        <h2 class="serif-title text-3xl sm:text-5xl font-medium tracking-wide text-tu-light leading-tight">
+                            Chef Zezinho e o<br>
+                            <span class="italic text-tu-bronze">Legado do Tradição Urbana</span>
+                        </h2>
+                    </div>
+
+                    <div class="h-0.5 w-20 bg-tu-bronze"></div>
+
+                    <div class="text-tu-muted text-sm sm:text-base leading-relaxed space-y-6 font-light">
+                        <p>
+                            Se você busca um ambiente tradicional e aconchegante, com produtos de extrema qualidade e que preservam a essência dos sabores, aqui é o seu lugar. Nosso atendimento de excelência é pessoalmente supervisionado pelo renomado <strong>Chef Zezinho</strong> que, junto com sua dedicada equipe, lidera uma inesquecível jornada de sabores contemporâneos.
+                        </p>
+                        <p>
+                            Com mais de 17 anos de história em Sorocaba, nosso espaço rústico requintado e acolhedor está impecavelmente preparado para receber você, sua família e amigos em momentos únicos, sejam jantares especiais ou grandes casamentos e celebrações customizadas.
+                        </p>
+                    </div>
+
+                    <!-- Métricas / Diferenciais Rápidos -->
+                    <div class="grid grid-cols-2 gap-6 pt-4 border-t border-white/5">
+                        <div>
+                            <span class="serif-title text-3xl font-medium text-tu-bronze block">17+ Anos</span>
+                            <span class="text-[10px] tracking-widest text-tu-muted uppercase block mt-1">De história e excelência</span>
+                        </div>
+                        <div>
+                            <span class="serif-title text-3xl font-medium text-tu-bronze block">Sorocaba</span>
+                            <span class="text-[10px] tracking-widest text-tu-muted uppercase block mt-1">Referência em gastronomia</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- MENU PREVIEW (CARROSSEL/GRID REAL DE TODOS OS PRATOS DO SITE) -->
+        <section id="cardapio" class="relative py-20 md:py-32 bg-[#121214] border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <!-- Seção Header -->
+                <div class="text-center space-y-4 mb-16">
+                    <span class="text-xs font-bold uppercase tracking-[0.3em] text-tu-bronze block">Menu Exclusivo</span>
+                    <h2 class="serif-title text-3xl sm:text-5xl font-medium tracking-wide text-tu-light">Nosso Cardápio Contemporâneo</h2>
+                    <p class="max-w-xl mx-auto text-xs sm:text-sm text-tu-muted font-light leading-relaxed">
+                        Conheça os pratos reais criados pelo Chef Zezinho. Sabores requintados elaborados com todo o carinho e cuidado técnico.
+                    </p>
+                </div>
+
+                <!-- Abas Interativas (Tabs) -->
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-12" id="menu-tabs">
+                    <button class="px-5 py-3 text-[11px] font-bold uppercase tracking-widest border border-tu-bronze bg-tu-bronze text-tu-dark transition-all duration-300 rounded-sm active-tab" data-target="almoco">
+                        Almoço à la Carte
+                    </button>
+                    <button class="px-5 py-3 text-[11px] font-bold uppercase tracking-widest border border-white/10 text-tu-light hover:border-tu-bronze hover:text-tu-bronze transition-all duration-300 rounded-sm" data-target="pratos">
+                        Pratos Individuais
+                    </button>
+                    <button class="px-5 py-3 text-[11px] font-bold uppercase tracking-widest border border-white/10 text-tu-light hover:border-tu-bronze hover:text-tu-bronze transition-all duration-300 rounded-sm" data-target="guarnicoes">
+                        Guarnições
+                    </button>
+                    <button class="px-5 py-3 text-[11px] font-bold uppercase tracking-widest border border-white/10 text-tu-light hover:border-tu-bronze hover:text-tu-bronze transition-all duration-300 rounded-sm" data-target="sobremesas">
+                        Sobremesas
+                    </button>
+                </div>
+
+                <!-- Grids de Pratos Reais -->
+                <div id="menu-container">
+                    
+                    <!-- Aba 1: Almoço à la Carte (7 pratos reais) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 transition-all duration-500 active-grid" id="almoco">
+                        
+                        <!-- Prato 1 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4KEPCX85AQ6QW71BVZ1GR.png" alt="Saladinha da Casa" class="w-full h-full object-cover">
+                                <span class="absolute top-4 left-4 bg-tu-bronze text-tu-dark text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Fresco</span>
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Saladinha da Casa</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 29,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Mix de folhas verdes nobres da época, tomates cereja grelhados e croutons da casa ao molho vinagrete especial.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 2 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4M6YGY71SPJ4PVME7CBRH.png" alt="Carpaccio Bovino" class="w-full h-full object-cover">
+                                <span class="absolute top-4 left-4 bg-tu-bronze text-tu-dark text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Assinatura</span>
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Carpaccio Bovino</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 48,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Fatias ultrafinas de lagarto bovino selecionado, rúcula selvagem, alcaparras e lascas generosas de queijo parmesão.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 3 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4MXTK4H5BJZ5FKNQN349S.png" alt="Pasteizinhos de Carne" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Pasteizinhos de Carne</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 34,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Porção crocante de pasteizinhos com recheio saboroso de carne temperada ao estilo tradicional da casa.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 4 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4NJDV3HKYMBHM6Y0K73TF.png" alt="Dadinhos de Tapioca" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Dadinhos de Tapioca</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 32,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Dadinhos fritos de tapioca crocantes por fora e macios por dentro, servidos com melado de cana.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 5 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4P9QCK71ASCYKHCQ5QRXZ.png" alt="Pão de Alho Tradição" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Pão de Alho Tradição</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 22,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Pão baguete recheado com creme de alho suave artesanal, coberto e gratinado com queijo especial.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 6 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4Q6REE7RPR7MKTSYB7YHW.png" alt="Batata Chips ou Palito" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Batata Chips / Palito</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 24,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Batatas finas rústicas selecionadas, cortadas artesanalmente e fritas até atingirem a crocância ideal.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 7 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFXP85BM42472PNGAN8JN1J5.png" alt="Pasteizinhos de Queijo" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Pasteizinhos de Queijo</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 32,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Pasteizinhos crocantes e sequinhos, recheados com um blend cremoso de queijos selecionados.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Aba 2: Pratos Individuais (10 pratos reais) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 transition-all duration-500 hidden" id="pratos">
+                        
+                        <!-- Prato 1 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4TBH35A72HZSJ07F8SZXA.png" alt="Ravioli Artesanal" class="w-full h-full object-cover">
+                                <span class="absolute top-4 left-4 bg-tu-bronze text-tu-dark text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Destaque</span>
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Ravioli Artesanal</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 72,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Ravioli fresco preparado artesanalmente na casa, recheado com blend suave de queijos especiais ao molho pomodoro.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 2 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4VBY7AMT9RXA567MAW36X.png" alt="Espaguete alho e óleo" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Espaguete Alho e Óleo</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 54,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Clássico espaguete italiano finalizado com alho dourado frito em azeite de oliva extra virgem e folhas frescas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 3 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4WEFNB1A0ZMFGG450MVNV.png" alt="Penne Parisiense" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Penne Parisiense</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 64,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Massa penne envolvida em creme de leite fresco, cubos de presunto cozido, ervilhas frescas e queijo parmesão.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 4 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4XKSR7PFBK98YD4092K6E.png" alt="Peito de frango à Parmegiana" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Frango à Parmegiana</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 68,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Peito de frango empanado crocante, gratinado com muçarela ao molho artesanal. Acompanha arroz e fritas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 5 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK4YJH41KJVVM70TWQVDGDE.png" alt="Filé Mignon à Parmegiana" class="w-full h-full object-cover">
+                                <span class="absolute top-4 left-4 bg-tu-bronze text-tu-dark text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Mais Pedido</span>
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Mignon à Parmegiana</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 89,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Filé mignon premium empanado, coberto com bastante queijo derretido e molho de tomate rústico. Acompanha arroz e fritas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 6 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK512WRW7G8DZDMSZB2EBWW.png" alt="Mignon Calabrês" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Mignon Calabrês</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 84,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Tiras macias de filé mignon salteadas com calabresa defumada artesanal, cebola roxa e tempero verde especial.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 7 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK51SF9653PXG6TFFDWYD7Z.png" alt="Filé Mignon ao molho escuro" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Mignon ao Molho Escuro</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 88,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Medalhões de filé mignon grelhados regados ao molho escuro demi-glace encorpado e cogumelos frescos da época.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 8 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK52QEYRBDPS1T1SJTQ7YKM.png" alt="Bife de Chorizo" class="w-full h-full object-cover">
+                                <span class="absolute top-4 left-4 bg-tu-bronze text-tu-dark text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Corte Nobre</span>
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Bife de Chorizo</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 95,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Corte premium grelhado de contrafilé Angus com sua clássica camada de gordura lateral que garante maciez incomparável.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 9 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK53YW22XD2K7SC91CRBD52.png" alt="Bife Ancho" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Bife Ancho Premium</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 98,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Corte alto extraído da parte dianteira do contrafilé, extremamente marmorizado, macio e incrivelmente suculento.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 10 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK54SZYVMPBDYM0RJZG1KKK.png" alt="Tilápia Empanada" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Tilápia Empanada</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 78,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Filé alto de tilápia fresca empanado com casquinha crocante no panko, acompanhado de creme cítrico especial.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Aba 3: Guarnições (6 pratos reais) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 transition-all duration-500 hidden" id="guarnicoes">
+                        
+                        <!-- Prato 1 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK588SR73FE533HX6CC620A.png" alt="Medalhão de Mignon" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Medalhão de Mignon</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 65,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Acompanhamento extra de dois medalhões nobres de filé mignon grelhados com perfeição na grelha.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 2 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK593C4DAZ5W1NCJAKJB0V6.png" alt="Filé de Peito de Frango" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Filé de Peito de Frango</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 42,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Peito de frango extra grelhado com ervas aromáticas e azeite, ideal para equilibrar seu almoço.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 3 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK59XN9Y30CKG2XY8ZSH0VC.png" alt="Farofa de Bacon Especial" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Farofa de Bacon</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 18,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Farofa crocante enriquecida com generosos pedaços de bacon dourado defumado e manteiga.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 4 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5AS3F0E3F2C2B3FQRK8KG.png" alt="Legumes Salteados na Manteiga" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Legumes Salteados</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 22,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Mix de legumes coloridos frescos levemente refogados na manteiga para preservar a textura al dente.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 5 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5BQ5RRDPNJTSDNHJ25YE4.png" alt="Feijão Caipira Tradicional" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Feijão Caipira</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 16,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Feijão preparado na panela de ferro com tempero caipira à base de alho, cebola e bacon.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 6 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5C9YTEJW8CEZP2GK6QBW5.png" alt="Arroz Branco" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Arroz Branco Soltinho</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 12,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Porção clássica de arroz agulhinha bem soltinho, refogado no alho e azeite.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Aba 4: Sobremesas (6 pratos reais) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 transition-all duration-500 hidden" id="sobremesas">
+                        
+                        <!-- Prato 1 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5F61WWJW8NKYSFEGJRVSC.png" alt="Petit Gateau Tradição" class="w-full h-full object-cover">
+                                <span class="absolute top-4 left-4 bg-tu-bronze text-tu-dark text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">Favorito</span>
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Petit Gateau Tradição</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 32,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Bolinho quente de chocolate de interior cremoso fluído, servido com sorvete de creme e farofa doce crocante.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 2 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5G07YF9Z9B2AVXYK1QEV6.png" alt="Creme de Papaya Tradição" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Creme de Papaya</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 26,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Creme aveludado batido de mamão papaya fresco com sorvete de creme, finalizado com licor de cassis importado.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 3 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5GTGK2Y8XZ095TBFSD391.png" alt="Strogonoff de Nozes" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Strogonoff de Nozes</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 28,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Creme nobre doce recheado com pedaços crocantes de nozes selecionadas e leve toque caramelizado.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 4 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5HPCDXVAEFXJ6H2WTF14A.png" alt="Mousse Suave de Limão" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Mousse de Limão</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 22,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Sobremesa super aerada, refrescante e cítrica na medida exata, decorada com raspas de limão taiti.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 5 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFK5JG4JA1NV3WFF9XAJAD3V.png" alt="Sorvete de Creme com Farofa Doce" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Sorvete com Farofa</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 24,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Bolas generosas de sorvete de creme artesanal servidas com farofinha doce crocante caramelizada.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prato 6 -->
+                        <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden hover-zoom hover:border-tu-bronze/30 hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+                            <div class="relative overflow-hidden aspect-square bg-tu-dark">
+                                <img src="Tradição Urbana_files/01KFXP1DXPFNFZKPDKBCP6H78S.png" alt="Crepe Suzete com Doce de Leite e Nozes" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-5 flex flex-col justify-between flex-grow">
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-baseline gap-2">
+                                        <h3 class="serif-title text-lg font-bold tracking-wide text-tu-light">Crepe Suzete Nozes</h3>
+                                        <span class="text-tu-bronze font-bold text-sm">R$ 34,00</span>
+                                    </div>
+                                    <p class="text-xs text-tu-muted font-light leading-relaxed">
+                                        Crepe clássico delicado recheado com doce de leite cremoso premium e pedaços de nozes crocantes.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Call to Action Cardápio Digital (Completo) -->
+                <div class="mt-16 text-center">
+                    <a href="https://www.tradicaourbana.com.br/documents/menu_tradicaourbana.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-3 text-xs sm:text-sm font-bold uppercase tracking-[0.2em] px-8 py-5 bg-transparent border-2 border-tu-bronze text-tu-bronze hover:bg-tu-bronze hover:text-tu-dark transition-all duration-300 rounded-sm">
+                        <span>Acessar Cardápio Digital Completo (PDF)</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DIFERENCIAIS / SERVIÇOS PREMIUM (COM FOTOS REAIS EM COMPONENTES DE VISÃO) -->
+        <section id="diferenciais" class="relative py-20 md:py-32 bg-tu-dark border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <!-- Cabeçalho -->
+                <div class="text-center space-y-4 mb-16 md:mb-24">
+                    <span class="text-xs font-bold uppercase tracking-[0.3em] text-tu-bronze block">Por Trás de Cada Detalhe</span>
+                    <h2 class="serif-title text-3xl sm:text-5xl font-medium tracking-wide text-tu-light">Nossos Pilares</h2>
+                    <div class="h-0.5 w-16 bg-tu-bronze mx-auto mt-4"></div>
+                </div>
+
+                <!-- Grid de Diferenciais com Fotos Reais Integradas -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+                    
+                    <!-- Card 1: Ingredientes Selecionados -->
+                    <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden flex flex-col justify-between group hover:border-tu-bronze/35 transition-all duration-500">
+                        <div class="relative overflow-hidden aspect-[4/3] bg-tu-dark hover-zoom">
+                            <img src="Tradição Urbana_files/01JNPDTJX02JC3YA7B7JG0S6MV.png" alt="Ingredientes e Pratos Tradição Urbana" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col justify-between">
+                            <div class="space-y-4">
+                                <div class="w-10 h-10 rounded-none bg-tu-bronze/10 border border-tu-bronze/35 flex items-center justify-center text-tu-bronze group-hover:bg-tu-bronze group-hover:text-tu-dark transition-all duration-500">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="serif-title text-2xl font-bold tracking-wide text-tu-light">Ingredientes Selecionados</h3>
+                                <p class="text-xs sm:text-sm text-tu-muted leading-relaxed font-light">
+                                    Trabalhamos em estreita parceria com produtores locais de Sorocaba para trazer diariamente vegetais frescos colhidos de manhã e carnes nobres com rigorosa certificação de origem Angus.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Eventos & Casamentos (Foto Real da Fachada / Decoração Evento) -->
+                    <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden flex flex-col justify-between group hover:border-tu-bronze/35 transition-all duration-500">
+                        <div class="relative overflow-hidden aspect-[4/3] bg-tu-dark hover-zoom">
+                            <img src="Tradição Urbana_files/01JFATSH8N42R8GQBV30TA1K3N.jpg" alt="Casamentos no Tradição Urbana" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col justify-between">
+                            <div class="space-y-4">
+                                <div class="w-10 h-10 rounded-none bg-tu-bronze/10 border border-tu-bronze/35 flex items-center justify-center text-tu-bronze group-hover:bg-tu-bronze group-hover:text-tu-dark transition-all duration-500">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="serif-title text-2xl font-bold tracking-wide text-tu-light">Espaço Casamentos & Eventos</h3>
+                                <p class="text-xs sm:text-sm text-tu-muted leading-relaxed font-light">
+                                    Nosso elegante ambiente rústico com arquitetura diferenciada e rica história em Sorocaba é o palco ideal para celebrar casamentos inesquecíveis, jantares corporativos e confraternizações exclusivas sob demanda.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Delivery Premium (Foto Interna) -->
+                    <div class="bg-tu-card border border-white/5 rounded-sm overflow-hidden flex flex-col justify-between group hover:border-tu-bronze/35 transition-all duration-500">
+                        <div class="relative overflow-hidden aspect-[4/3] bg-tu-dark hover-zoom">
+                            <img src="Tradição Urbana_files/01JFAAF1JR6NBGCDEJGDMZJDXH.webp" alt="Ambiente Interno Tradição Urbana" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col justify-between">
+                            <div class="space-y-4">
+                                <div class="w-10 h-10 rounded-none bg-tu-bronze/10 border border-tu-bronze/35 flex items-center justify-center text-tu-bronze group-hover:bg-tu-bronze group-hover:text-tu-dark transition-all duration-500">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="serif-title text-2xl font-bold tracking-wide text-tu-light">Gastronomia no seu Lar</h3>
+                                <p class="text-xs sm:text-sm text-tu-muted leading-relaxed font-light">
+                                    Embalagens personalizadas de design premium desenvolvidas cientificamente para assegurar que a temperatura, sabor e a belíssima apresentação dos pratos do Chef Zezinho cheguem perfeitos no conforto do seu lar.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SEÇÃO DE RESERVAS E CONTATO (CONVERSÃO MÁXIMA - BACKGROUND REAL) -->
+        <section id="reservas" class="relative py-20 md:py-32 bg-[#121214] border-t border-white/5 bg-cover bg-center" style="background-image: linear-gradient(rgba(18, 18, 20, 0.95), rgba(18, 18, 20, 0.95)), url('Tradição Urbana_files/01JFAAF1JR6NBGCDEJGDMZJDXH.webp');">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
+                    
+                    <!-- Lado Esquerdo: Formulário Inteligente de WhatsApp -->
+                    <div class="lg:col-span-7 bg-tu-card/90 backdrop-blur-md border border-white/5 p-8 md:p-12 shadow-2xl rounded-sm flex flex-col justify-between">
+                        <div class="space-y-6">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-tu-bronze block mb-2">Simples & Rápido</span>
+                                <h3 class="serif-title text-3xl font-medium tracking-wide text-tu-light">Solicitar Reserva Online</h3>
+                                <p class="text-xs text-tu-muted font-light mt-2 leading-relaxed">
+                                    Preencha os dados abaixo para enviar sua solicitação de reserva diretamente ao nosso WhatsApp. Responderemos imediatamente!
+                                </p>
+                            </div>
+
+                            <form id="reserva-form" class="space-y-5 pt-4">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="space-y-1.5">
+                                        <label for="nome" class="text-[10px] uppercase font-bold tracking-widest text-tu-muted">Seu Nome *</label>
+                                        <input type="text" id="nome" required class="w-full bg-tu-dark/60 border border-white/10 px-4 py-3 text-sm text-tu-light focus:outline-none focus:border-tu-bronze transition rounded-none font-light" placeholder="Ex: Roberto Silva">
+                                    </div>
+                                    <div class="space-y-1.5">
+                                        <label for="telefone" class="text-[10px] uppercase font-bold tracking-widest text-tu-muted">WhatsApp / Celular *</label>
+                                        <input type="tel" id="telefone" required class="w-full bg-tu-dark/60 border border-white/10 px-4 py-3 text-sm text-tu-light focus:outline-none focus:border-tu-bronze transition rounded-none font-light" placeholder="Ex: (15) 99999-9999">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                    <div class="space-y-1.5">
+                                        <label for="data" class="text-[10px] uppercase font-bold tracking-widest text-tu-muted">Data Pretendida *</label>
+                                        <input type="date" id="data" required class="w-full bg-tu-dark/60 border border-white/10 px-4 py-3 text-sm text-tu-light focus:outline-none focus:border-tu-bronze transition rounded-none font-light">
+                                    </div>
+                                    <div class="space-y-1.5">
+                                        <label for="hora" class="text-[10px] uppercase font-bold tracking-widest text-tu-muted">Horário *</label>
+                                        <input type="time" id="hora" required class="w-full bg-tu-dark/60 border border-white/10 px-4 py-3 text-sm text-tu-light focus:outline-none focus:border-tu-bronze transition rounded-none font-light">
+                                    </div>
+                                    <div class="space-y-1.5">
+                                        <label for="pessoas" class="text-[10px] uppercase font-bold tracking-widest text-tu-muted">Número de Pessoas *</label>
+                                        <select id="pessoas" required class="w-full bg-tu-dark/60 border border-white/10 px-4 py-3 text-sm text-tu-light focus:outline-none focus:border-tu-bronze transition rounded-none font-light">
+                                            <option value="1">1 Pessoa</option>
+                                            <option value="2" selected>2 Pessoas</option>
+                                            <option value="3">3 Pessoas</option>
+                                            <option value="4">4 Pessoas</option>
+                                            <option value="5">5 Pessoas</option>
+                                            <option value="6">6 Pessoas</option>
+                                            <option value="7">7 Pessoas</option>
+                                            <option value="8+">Mais de 8 Pessoas</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-1.5">
+                                    <label for="observacoes" class="text-[10px] uppercase font-bold tracking-widest text-tu-muted">Ocasião Especial ou Observação</label>
+                                    <textarea id="observacoes" rows="2" class="w-full bg-tu-dark/60 border border-white/10 px-4 py-3 text-sm text-tu-light focus:outline-none focus:border-tu-bronze transition rounded-none font-light" placeholder="Ex: Aniversário, mesa perto da janela..."></textarea>
+                                </div>
+
+                                <div class="pt-2">
+                                    <button type="submit" class="w-full text-xs font-bold uppercase tracking-widest px-8 py-4 bg-tu-bronze text-tu-dark hover:bg-tu-gold hover:text-tu-dark transition-all duration-300 gold-glow flex items-center justify-center space-x-2 rounded-sm cursor-pointer">
+                                        <svg class="w-4 h-4 fill-current" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+                                        </svg>
+                                        <span>Solicitar pelo WhatsApp</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Lado Direito: Informações Reais & Mapas de Localização com Ícones Reais -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-8 bg-tu-card/90 backdrop-blur-md border border-white/5 p-8 md:p-12 shadow-2xl rounded-sm">
+                        
+                        <div class="space-y-6">
+                            <span class="text-xs font-bold uppercase tracking-widest text-tu-bronze block">Localização & Contato</span>
+                            <h3 class="serif-title text-3xl font-medium tracking-wide text-tu-light">Venha nos Visitar</h3>
+                            <div class="h-0.5 w-12 bg-tu-bronze"></div>
+                            
+                            <address class="text-sm font-light text-tu-muted not-italic leading-relaxed space-y-4">
+                                <p class="flex items-start">
+                                    <svg class="w-5 h-5 text-tu-bronze mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    <span>R. Ana Monteiro de Carvalho, 75<br>Jardim Santa Rosália, Sorocaba - SP</span>
+                                </p>
+                                <p class="flex items-center">
+                                    <svg class="w-5 h-5 text-tu-bronze mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                    <a href="tel:+5515997712388" class="hover:text-tu-bronze transition-colors">(15) 99771-2388</a>
+                                </p>
+                            </address>
+                        </div>
+
+                        <!-- Botões de Rota com Ícones Reais -->
+                        <div class="space-y-4 pt-4 border-t border-white/5">
+                            <span class="text-[10px] uppercase font-bold tracking-widest text-tu-muted block mb-2">Traçar Rota Direta</span>
+                            <div class="grid grid-cols-2 gap-4">
+                                <a href="https://waze.com/ul/h6gy62kzg7" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center border border-white/10 hover:border-tu-bronze p-3 text-center transition duration-300 rounded-sm bg-tu-dark/60 group">
+                                    <img src="Tradição Urbana_files/waze.webp" alt="Navegar com Waze" class="w-8 h-8 object-contain mb-2 group-hover:scale-105 transition duration-300">
+                                    <span class="text-[10px] font-bold uppercase tracking-widest text-tu-muted group-hover:text-tu-bronze">Waze</span>
+                                </a>
+                                <a href="https://www.google.com.br/maps/place/Tradi%C3%A7%C3%A3o+Urbana+Bar+e+Restaurante/@-23.4842055,-47.4417423,17z/data=!3m1!4b1!4m6!3m5!1s0x94cf600f629d7831:0x8257c5cbe8a82a7f!8m2!3d-23.4842104!4d-47.4391674!16s%2Fg%2F11h0vk3vc?entry=ttu" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center border border-white/10 hover:border-tu-bronze p-3 text-center transition duration-300 rounded-sm bg-tu-dark/60 group">
+                                    <img src="Tradição Urbana_files/google-maps.webp" alt="Navegar com Google Maps" class="w-8 h-8 object-contain mb-2 group-hover:scale-105 transition duration-300">
+                                    <span class="text-[10px] font-bold uppercase tracking-widest text-tu-muted group-hover:text-tu-bronze">Maps</span>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER MINIMALISTA & LUXUOSO -->
+    <footer class="bg-tu-dark border-t border-white/5 pt-16 pb-8 text-tu-light">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+            
+            <!-- Coluna 1: Funcionamento -->
+            <div class="space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-widest text-tu-bronze">Funcionamento</h4>
+                <div class="h-0.5 w-8 bg-tu-bronze"></div>
+                <ul class="text-xs font-light text-tu-muted space-y-3 leading-relaxed">
+                    <li>
+                        <strong class="text-tu-light block uppercase tracking-wider text-[10px]">Segunda a Sexta</strong>
+                        <span>Almoço: 11h30 - 15h00 | Jantar: Temporariamente Fechado</span>
+                    </li>
+                    <li>
+                        <strong class="text-tu-light block uppercase tracking-wider text-[10px]">Sábado</strong>
+                        <span>Exclusivo para Casamentos e Eventos Privados</span>
+                    </li>
+                    <li>
+                        <strong class="text-tu-light block uppercase tracking-wider text-[10px]">Domingo</strong>
+                        <span>Fechado</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Coluna 2: Redes Sociais & Reservas -->
+            <div class="space-y-6 text-center md:text-left">
+                <h4 class="text-xs font-bold uppercase tracking-widest text-tu-bronze">Social & Reservas</h4>
+                <div class="h-0.5 w-8 bg-tu-bronze mx-auto md:mx-0"></div>
+                
+                <div class="flex justify-center md:justify-start space-x-6">
+                    <a href="https://www.instagram.com/tradicaourbana/" target="_blank" rel="noopener noreferrer" class="text-tu-muted hover:text-tu-bronze transition-colors" aria-label="Acessar Instagram">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://pt-br.facebook.com/tradicaourbana/" target="_blank" rel="noopener noreferrer" class="text-tu-muted hover:text-tu-bronze transition-colors" aria-label="Acessar Facebook">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="pt-2">
+                    <a href="https://wa.me/5515997712388" target="_blank" rel="noopener noreferrer" class="inline-block text-[10px] font-bold uppercase tracking-widest text-tu-dark bg-tu-bronze px-5 py-3 hover:bg-tu-gold hover:text-tu-dark transition duration-300 rounded-sm">
+                        WhatsApp Direto
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 3: Links Rápidos (Sitemap) -->
+            <div class="space-y-4 text-center md:text-left">
+                <h4 class="text-xs font-bold uppercase tracking-widest text-tu-bronze">Mapa do Site</h4>
+                <div class="h-0.5 w-8 bg-tu-bronze mx-auto md:mx-0"></div>
+                <nav class="flex flex-col space-y-2 text-xs font-light text-tu-muted uppercase tracking-wider">
+                    <a href="#inicio" class="hover:text-tu-bronze transition-colors">Início</a>
+                    <a href="#sobre" class="hover:text-tu-bronze transition-colors">Sobre o Restaurante</a>
+                    <a href="#cardapio" class="hover:text-tu-bronze transition-colors">Cardápio Destaques</a>
+                    <a href="#diferenciais" class="hover:text-tu-bronze transition-colors">Diferenciais</a>
+                    <a href="#reservas" class="hover:text-tu-bronze transition-colors">Fazer Reservas</a>
+                </nav>
+            </div>
+
+        </div>
+
+        <!-- Rodapé Final -->
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between text-xs text-tu-muted space-y-4 md:space-y-0">
+            <p class="font-light text-center md:text-left">
+                © 2026 Tradição Urbana. Todos os direitos reservados.
+            </p>
+            
+            <p class="font-light flex items-center justify-center space-x-1">
+                <span>Refatorado com imagens originais por</span>
+                <span class="text-tu-bronze font-bold tracking-widest">Antigravity AI</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DE WHATSAPP (UX EXCELÊNCIA) -->
+    <a href="https://api.whatsapp.com/send?phone=5515997712388&text=Olá!%20Vi%20o%20site%20de%20vocês%20e%20gostaria%20de%20solicitar%20uma%20reserva..." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#20ba5a] text-white flex items-center justify-center shadow-2xl transition duration-300 rounded-full hover:scale-110 active:scale-95" aria-label="Chamar no WhatsApp">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+        </svg>
+    </a>
+
+    <!-- JAVASCRIPT: LÓGICA E INTERAÇÕES FLUIDAS -->
+    <script>
+        // 1. Controle da Transição e Transparência da Navbar ao Rolar a Página
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-6');
+                navbar.style.background = 'rgba(11, 11, 12, 0.95)';
+            } else {
+                navbar.classList.add('py-6');
+                navbar.classList.remove('py-4');
+                navbar.style.background = 'rgba(11, 11, 12, 0.85)';
+            }
+        });
+
+        // 2. Hamburguer / Mobile Menu Interativo
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const line1 = document.getElementById('line1');
+        const line2 = document.getElementById('line2');
+        const line3 = document.getElementById('line3');
+        let menuOpen = false;
+
+        function toggleMenu() {
+            menuOpen = !menuOpen;
+            if (menuOpen) {
+                // Abrir Menu
+                mobileMenu.classList.remove('translate-x-full');
+                line1.classList.add('rotate-45', 'translate-y-2');
+                line2.classList.add('opacity-0');
+                line3.classList.add('-rotate-45', '-translate-y-2');
+                document.body.style.overflow = 'hidden';
+            } else {
+                // Fechar Menu
+                mobileMenu.classList.add('translate-x-full');
+                line1.classList.remove('rotate-45', 'translate-y-2');
+                line2.classList.remove('opacity-0');
+                line3.classList.remove('-rotate-45', '-translate-y-2');
+                document.body.style.overflow = '';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+
+        // Fechar menu mobile ao clicar em um link
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (menuOpen) toggleMenu();
+            });
+        });
+
+        // 3. Sistema de Abas (Tabs) do Cardápio Interativo
+        const tabs = document.querySelectorAll('#menu-tabs button');
+        const grids = document.querySelectorAll('#menu-container > div');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.getAttribute('data-target');
+
+                // Atualizar estilos dos botões das abas
+                tabs.forEach(t => {
+                    t.classList.remove('bg-tu-bronze', 'text-tu-dark');
+                    t.classList.add('text-tu-light', 'border-white/10');
+                });
+                tab.classList.add('bg-tu-bronze', 'text-tu-dark');
+                tab.classList.remove('text-tu-light', 'border-white/10');
+
+                // Alternar visibilidade dos grids de pratos
+                grids.forEach(grid => {
+                    if (grid.id === target) {
+                        grid.classList.remove('hidden');
+                        grid.classList.add('grid');
+                    } else {
+                        grid.classList.remove('grid');
+                        grid.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // 4. Formulário Inteligente de Reserva Integrado ao WhatsApp
+        const form = document.getElementById('reserva-form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Coletar os valores inseridos
+            const nome = document.getElementById('nome').value;
+            const telefone = document.getElementById('telefone').value;
+            const dataVal = document.getElementById('data').value;
+            const hora = document.getElementById('hora').value;
+            const pessoas = document.getElementById('pessoas').value;
+            const observacoes = document.getElementById('observacoes').value;
+
+            // Formatar data em PT-BR (dd/mm/aaaa)
+            const dataObj = new Date(dataVal + 'T00:00:00');
+            const dataFormatada = dataObj.toLocaleDateString('pt-BR');
+
+            // Criar mensagem estruturada e elegante
+            let mensagem = `Olá! Vi o site de vocês e gostaria de solicitar uma reserva:\n\n`;
+            mensagem += `👤 *Nome:* ${nome}\n`;
+            mensagem += `📱 *Celular:* ${telefone}\n`;
+            mensagem += `📅 *Data:* ${dataFormatada}\n`;
+            mensagem += `🕒 *Horário:* ${hora}\n`;
+            mensagem += `👥 *Pessoas:* ${pessoas} pessoa(s)\n`;
+            
+            if (observacoes.trim() !== "") {
+                mensagem += `📝 *Observação:* ${observacoes}\n`;
+            }
+            
+            mensagem += `\nPor favor, confirmem a disponibilidade de mesa. Obrigado!`;
+
+            // Codificar para URL
+            const urlMensagem = encodeURIComponent(mensagem);
+            
+            // API do WhatsApp
+            const wppUrl = `https://api.whatsapp.com/send?phone=5515997712388&text=${urlMensagem}`;
+            
+            // Abrir nova janela
+            window.open(wppUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
